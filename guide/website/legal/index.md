@@ -19,4 +19,4 @@ Addressing legal requirements early in the planning phase helps you protect rese
 
 * **[Sensitive Data](./sensitive_data.md):** Explains how to handle personal, sensitive, dual-use, and ethically sensitive data, and how to document the technical and organizational safeguards you will adopt in your DMP.
 * **[Italian Regulatory Framework: AgID Guidelines](./agid_guidelines.md):** Introduces the binding technical guidelines issued by AgID (*Agenzia per l'Italia Digitale*) for Italian Public Administrations, public universities, and Public Research Institutions (EPR), highlighting the areas that intersect with Research Data Management.
-* **Legal Resources and References:** A dedicated page collecting curated external references, glossaries, and legal toolkits to support researchers navigating EU and national data legislation.
+* **[European Legal Resources and References](./european_legal_resources_and_references.md):** A dedicated page collecting curated external references, glossaries, and legal toolkits to support researchers navigating EU and national data legislation.
