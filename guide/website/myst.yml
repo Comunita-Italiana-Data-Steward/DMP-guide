@@ -46,6 +46,10 @@ project:
       children:
         - file: legal/sensitive_data.md
           title: Sensitive data
+        - file: legal/agid_guidelines.md
+          title: Italian Regulatory Framework: AgID Guidelines
+        - file: legal/european_legal_resources_and_references.md
+          title: European Legal Resources and References
     - file: software/index.md
       title: Software
       children:
